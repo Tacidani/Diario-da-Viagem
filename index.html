@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#252018"><meta name="description" content="Diário da Viagem — livro digital interativo com 46 páginas.">
+<title>Diário da Viagem — Flipbook</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="topbar">
+    <div class="book-title">Diário da Viagem</div>
+    <div class="hint">Arraste as páginas ou toque nos cantos para folhear</div>
+  </header>
+  <section class="stage" aria-label="Livro digital">
+    <button class="edge-hit left-hit" id="leftCorner" aria-label="Página anterior" title="Página anterior"></button>
+    <div class="book-wrap" id="bookWrap">
+      <div class="book-shadow"></div>
+      <div class="page-under" id="underPage"><img id="underImage" alt="Próxima página do livro"></div>
+      <div class="sheet" id="sheet">
+        <div class="page-face front"><img id="pageImage" src="assets/page-01.webp" alt="Página 1 do Diário da Viagem" draggable="false"></div>
+        <div class="page-face back"></div>
+      </div>
+      <div class="spine-shadow"></div>
+      <button class="edge-hit right-hit" id="rightCorner" aria-label="Próxima página" title="Próxima página"></button>
+    </div>
+  </section>
+  <footer class="controls">
+    <button class="nav-btn" id="prevBtn" aria-label="Página anterior">‹ <span>Anterior</span></button>
+    <div class="page-count"><span id="pageNow">1</span><span class="slash">/</span>46</div>
+    <button class="nav-btn" id="nextBtn" aria-label="Próxima página"><span>Próxima</span> ›</button>
+  </footer>
+  <div class="bottom-note">Use as setas do teclado, os botões ou arraste a página.</div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

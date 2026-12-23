@@ -1,0 +1,27 @@
+DIÁRIO DA VIAGEM — FLIPBOOK DIGITAL
+==================================
+
+CONTEÚDO
+- index.html: abra este arquivo em um navegador para visualizar o flipbook.
+- style.css e app.js: aparência, controles e animação 3D de virada.
+- assets/: 46 imagens de página, renderizadas diretamente do PDF original em alta resolução.
+
+COMO USAR LOCALMENTE
+1. Extraia todo o ZIP para uma pasta.
+2. Abra index.html em um navegador moderno (Chrome, Edge, Firefox ou Safari).
+3. Folheie com os botões, clicando nas laterais/cantos da página, arrastando a página ou usando as setas do teclado.
+
+PUBLICAR GRATUITAMENTE (GitHub Pages)
+1. Crie uma conta gratuita em https://github.com/ (se ainda não tiver).
+2. Crie um repositório público, por exemplo: diario-da-viagem.
+3. Envie o conteúdo desta pasta para a raiz do repositório, mantendo index.html, style.css, app.js e a pasta assets juntos.
+4. No repositório, abra Settings > Pages.
+5. Em Build and deployment, selecione Deploy from a branch; escolha a branch main e a pasta / (root), depois clique em Save.
+6. Aguarde a publicação. O GitHub mostrará um endereço público semelhante a https://seu-usuario.github.io/diario-da-viagem/.
+7. Compartilhe esse endereço. O visitante abre o livro diretamente no navegador, sem instalar nada.
+
+IMPORTANTE
+- O livro contém as 46 páginas completas, incluindo capa e contracapa, sem reescrever nem reorganizar o conteúdo.
+- As páginas foram convertidas em imagens WebP de alta qualidade para manter a aparência visual do PDF e facilitar o carregamento no navegador.
+- Mantenha a estrutura de arquivos e pastas ao hospedar; não mova as imagens para outro local.
+- O efeito de virada é implementado localmente em CSS/JavaScript; não depende de serviços externos ou anúncios.
